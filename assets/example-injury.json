@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "match_id2": 2728302,
+      "attract_text": "女王公园巡游者三首发伤退，防线与边锋多人缺阵！",
+      "injury_title": "女王公园巡游者VS狼队伤停解读",
+      "injury_text": "联赛第 20 轮，女王公园巡游者将在洛夫图斯路球场对阵狼队，女王巡游者上一轮 0 比 1 输给斯托克城，状态不佳，主力后卫杰克・克拉克 - 索尔特因伤无法出战。狼队上一轮 4 比 1 战胜南安普顿，踢出本赛季最佳一战。重点关注亚当・阿姆斯特朗，他在顶替受伤的劳尔・希门尼斯首发之后表现非常亮眼。希门尼斯仍在休养。",
+      "home_injury_text": "受伤5人",
+      "home_attack_text": "进攻端，伤员合计占全队进球19.1%、助攻11.2%、射门27.7%、关键传球11.5%（主要来自吉米·邓恩、阿马杜·姆本盖）；预计场均进球由1.42降至1.15（-0.27）。",
+      "home_defense_text": "防守端，防线伤员合计占全队拦截25.6%、解围36.8%、抢断25.2%（防守端合计31.5%）；预计场均失球由1.11升至1.46（+0.35）；后场稳定性明显下降。",
+      "home_attack_data": {
+        "goal": "19.1",
+        "assist": "11.2",
+        "shot": "27.7",
+        "key_pass": "11.5"
+      },
+      "home_defense_data": {
+        "intercept": "25.6",
+        "clearance": "36.8",
+        "tackle": "25.2"
+      },
+      "home_player_injury": [
+        { "player_name": "吉米·邓恩", "match_stats": "13场3球", "position": "后卫", "status": "受伤", "impact": "小", "sort_val": "10" },
+        { "player_name": "阿马杜·姆本盖", "match_stats": "10场", "position": "后卫", "status": "受伤", "impact": "大", "sort_val": "10" },
+        { "player_name": "杰克·克拉克-索尔特", "match_stats": "7场", "position": "后卫", "status": "受伤", "impact": "小", "sort_val": "10" },
+        { "player_name": "夸梅·波库", "match_stats": "11场1球", "position": "中场", "status": "受伤", "impact": "小", "sort_val": "10" },
+        { "player_name": "丹尼斯·瑟金", "match_stats": "14场", "position": "后卫", "status": "受伤", "impact": "中", "sort_val": "10" }
+      ],
+      "away_injury_text": "受伤3人、出战成疑2人",
+      "away_attack_text": "进攻端，伤员合计占全队进球22.4%、助攻9.8%、射门18.6%、关键传球13.2%（主要来自劳尔·希门尼斯、马特乌斯-马内）；预计场均进球由1.66降至1.38（-0.28）。",
+      "away_defense_text": "防守端，防线伤员合计占全队拦截20.1%、解围31.4%、抢断18.9%（防守端合计23.8%）；预计场均失球由1.05升至1.29（+0.24）；后场稳定性有所下降。",
+      "away_attack_data": {
+        "goal": "22.4",
+        "assist": "9.8",
+        "shot": "18.6",
+        "key_pass": "13.2"
+      },
+      "away_defense_data": {
+        "intercept": "20.1",
+        "clearance": "31.4",
+        "tackle": "18.9"
+      },
+      "away_player_injury": [
+        { "player_name": "劳尔·希门尼斯", "match_stats": "6场3球", "position": "前锋", "status": "受伤", "impact": "中", "sort_val": "10" },
+        { "player_name": "纳赛尔·吉加", "match_stats": "11场", "position": "后卫", "status": "出战成疑", "impact": "中", "sort_val": "10" },
+        { "player_name": "吉斯兰·科南", "match_stats": "2场", "position": "后卫", "status": "受伤", "impact": "大", "sort_val": "10" },
+        { "player_name": "乔丹·詹姆斯", "match_stats": "17场2球", "position": "中场", "status": "出战成疑", "impact": "中", "sort_val": "10" },
+        { "player_name": "马特乌斯-马内", "match_stats": "21场2球3助", "position": "边锋", "status": "受伤", "impact": "大", "sort_val": "10" }
+      ]
+    }
+  ]
+}

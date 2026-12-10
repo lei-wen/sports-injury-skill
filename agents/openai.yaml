@@ -1,0 +1,4 @@
+interface:
+  display_name: "伤停解读自动同步"
+  short_description: "校验并同步足球伤停解读到 BatchAddInjuryCustom"
+  default_prompt: "使用 $sports-injury-skill 整理并同步这场比赛的伤停解读信息。"
